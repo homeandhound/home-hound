@@ -1,1 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Helping Hand New Forest</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+    body { font-family: 'Poppins', sans-serif; margin: 0; padding: 0; background-color: #fffdf9; color: #333; }
+    header { background: linear-gradient(135deg, #92c37c, #64a373); color: white; text-align: center; padding: 3rem 1rem; position: relative; overflow: hidden; }
+    header h1 { font-size: 2.5rem; margin: 0; }
+    header p { font-size: 1.2rem; margin-top: 0.5rem; }
+    section { padding: 2rem 1rem; max-width: 1000px; margin: auto; }
+    h2 { color: #64a373; text-align: center; margin-bottom: 1.5rem; }
+    .services { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem; }
+    .card { background: white; padding: 1.5rem; border-radius: 15px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); transition: transform 0.2s ease, box-shadow 0.2s ease; }
+    .card:hover { transform: translateY(-5px); box-shadow: 0 6px 12px rgba(0,0,0,0.15); }
+    .card h3 { color: #4b7355; }
+    .contact { text-align: center; background-color: #f0f9f3; padding: 3rem 1rem; border-top: 3px solid #64a373; }
+    .contact a { background-color: #64a373; color: white; text-decoration: none; padding: 0.9rem 2rem; border-radius: 30px; display: inline-block; margin-top: 1rem; transition: background-color 0.3s ease; }
+    .contact a:hover { background-color: #4b7355; }
+    footer { text-align: center; padding: 1rem; background-color: #4b7355; color: white; font-size: 0.9rem; }
+    .dog-animation { position: absolute; width: 80px; bottom: 0; left: -100px; animation: runAcross 12s linear infinite; }
+    @keyframes runAcross { 0% { left: -100px; } 100% { left: 110%; } }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Helping Hand New Forest 🐾</h1>
+    <p>Your friendly local support for homes, pets & everyday life.</p>
+    <img class="dog-animation" src="https://cdn-icons-png.flaticon.com/512/616/616408.png" alt="Running dog animation">
+  </header>
 
+  <section>
+    <h2>About Us</h2>
+    <p style="text-align:center; max-width:700px; margin:auto;">At Helping Hand New Forest, we believe in genuine care for your home, pets, and loved ones. Based in Ringwood and serving the New Forest area, we’re all about making daily life easier — with trust, kindness, and reliability.</p>
+  </section>
+
+  <section>
+    <h2>Our Services</h2>
+    <div class="services">
+      <div class="card">
+        <h3>🐶 Pet Care</h3>
+        <ul>
+          <li>Dog walking (30–60 minutes)</li>
+          <li>Pet sitting / home visits</li>
+          <li>Feeding, playtime & check-ins</li>
+          <li>Small animal care (cats, rabbits, etc.)</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>🧹 Cleaning Services</h3>
+        <ul>
+          <li>Regular home cleaning (weekly or fortnightly)</li>
+          <li>One-off & deep cleans</li>
+          <li>Move-in / move-out cleaning</li>
+          <li>Eco-friendly cleaning options</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>🛒 Errands & Home Help</h3>
+        <ul>
+          <li>Grocery shopping & prescription collection</li>
+          <li>Post office or delivery waiting</li>
+          <li>Light gardening or tidying</li>
+          <li>General errands or local tasks</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>🤝 Companionship & Check-Ins</h3>
+        <ul>
+          <li>Friendly welfare visits</li>
+          <li>Light household help & meal prep</li>
+          <li>Social outings or walks</li>
+          <li>Appointment companionship</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact">
+    <h2>Get in Touch</h2>
+    <p>We’d love to hear from you! Whether you need a helping hand for your home, your pets, or a loved one — we’re here to make life easier and brighter.</p>
+    <p>Email: <strong>info@helpinghandnewforest.co.uk</strong></p>
+    <p>Phone: <strong>07700 123456</strong></p>
+    <a href="mailto:info@helpinghandnewforest.co.uk">Send a Message</a>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Helping Hand New Forest | Caring for homes, pets & people with heart.</p>
+  </footer>
+</body>
+</html>
